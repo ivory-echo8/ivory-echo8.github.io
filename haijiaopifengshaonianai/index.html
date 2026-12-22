@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角披风少年爱老妈_海边披风少年成长故事_披风少年与老妈的温情日常</title>
+<meta name="description" content="海角披风少年爱老妈品牌官网，讲海边披风少年与老妈的温情故事，展示披风文创、海角影像与亲子日常，呈现海角披风少年爱老妈的成长温度。">
+<meta name="keywords" content="海角披风少年爱老妈,海边披风少年,披风少年成长故事,海角披风文创,披风少年与老妈的温情日常">
+<meta name="author" content="海角披风少年爱老妈">
+<meta property="og:title" content="海角披风少年爱老妈">
+<meta property="og:description" content="海角披风少年爱老妈品牌官网，记录海边披风少年与老妈的温情日常。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1e7f7a;
+  --brand-dark:#13595a;
+  --brand-light:#e6f3f2;
+  --accent:#e98a3a;
+  --accent-soft:#fdf0e2;
+  --ink:#182a33;
+  --muted:#5c7480;
+  --line:#d8e4e8;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,42,51,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.5px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,3.6vw,2.9rem);font-weight:800}
+h2{font-size:clamp(1.35rem,2.2vw,2rem);font-weight:800}
+h3{font-size:clamp(1.05rem,1.3vw,1.28rem);font-weight:700}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(1rem,1.3vw + .6rem,1.22rem);color:var(--brand-dark);letter-spacing:.02em}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{width:2.15rem;height:2.15rem;border-radius:12px;background:linear-gradient(135deg,var(--brand),#2fa8a0);display:grid;place-items:center;color:#fff;font-size:.86rem;font-weight:800;flex:0 0 auto}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--brand-dark);cursor:pointer;
+}
+.nav-toggle[aria-expanded="true"]{background:var(--brand);color:#fff}
+.site-nav ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0}
+.site-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;font-size:.94rem;color:var(--ink);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.site-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{position:relative;overflow:hidden;color:#fff;padding:clamp(3rem,7vw,6rem) 0 clamp(3rem,6vw,5rem)}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  filter:saturate(1.05);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(120deg,rgba(14,60,66,.9) 0%,rgba(19,89,90,.72) 45%,rgba(233,138,58,.35) 100%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;gap:2rem;grid-template-columns:1.15fr .85fr;align-items:center}
+.hero-kicker{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);padding:.28rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.06em;margin-bottom:1rem}
+.hero h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.24)}
+.hero p{font-size:clamp(1rem,1.1vw + .7rem,1.12rem);color:rgba(255,255,255,.92);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.3rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#22160c}
+.btn-primary:hover,.btn-primary:focus{background:#ffa557;color:#22160c;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.22)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover,.btn-ghost:focus{background:#fff;color:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.35);
+  box-shadow:0 22px 48px rgba(0,0,0,.3);background:#0e2c30;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{padding:.7rem .95rem;font-size:.85rem;background:rgba(10,44,48,.86);color:rgba(255,255,255,.86)}
+
+/* stats */
+.stats{background:var(--card);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.8rem 0}
+.stat{text-align:center;padding:.5rem}
+.stat b{display:block;font-size:clamp(1.5rem,2.4vw,2.1rem);color:var(--brand-dark);font-weight:800;line-height:1.2}
+.stat span{font-size:.88rem;color:var(--muted)}
+
+/* section shell */
+.section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+.section-head{max-width:52rem;margin-bottom:2rem}
+.section-head .tag{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.1em;color:var(--brand);background:var(--brand-light);padding:.24rem .7rem;border-radius:999px;margin-bottom:.7rem}
+.section-head p{color:var(--muted)}
+.section.alt{background:var(--card)}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.section.alt .card{background:var(--bg)}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcdada}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.card-body h3{margin:0}
+.card-body p{color:var(--muted);font-size:.94rem;margin:0}
+.badge{position:absolute;left:.7rem;top:.7rem;background:rgba(19,89,90,.9);color:#fff;font-size:.76rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em}
+
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;
+  padding:.4rem .95rem;font-size:.9rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem}
+.search-box input{border:0;background:transparent;font-size:.93rem;color:var(--ink);width:min(42vw,15rem);outline:none;padding:.3rem 0}
+.search-box input::placeholder{color:#94a8b2}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:700;cursor:pointer}
+.search-box button:hover{background:var(--brand-dark)}
+.filter-hint{font-size:.86rem;color:var(--muted);margin-bottom:.9rem;min-height:1.2em}
+.no-result{padding:1.6rem;border:1px dashed var(--line);border-radius:var(--radius);text-align:center;color:var(--muted);grid-column:1/-1}
+
+/* story split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.split figure img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.split figcaption{font-size:.84rem;color:var(--muted);padding:.6rem .9rem}
+.split .eyebrow{color:var(--accent);font-weight:800;letter-spacing:.08em;font-size:.82rem}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:11px;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem 2.4rem}
+.timeline li::before{content:"";position:absolute;left:4px;top:.5rem;width:14px;height:14px;border-radius:50%;background:var(--brand);border:3px solid var(--card);box-shadow:0 0 0 1px var(--brand)}
+.timeline h3{margin:0 0 .25rem}
+.timeline .when{font-size:.82rem;font-weight:700;color:var(--accent);letter-spacing:.04em}
+.timeline p{margin:.3rem 0 0;color:var(--muted);font-size:.94rem}
+
+/* feature block with like/copy */
+.featured{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:1.6rem;align-items:center;
+  background:linear-gradient(135deg,#0f4a50,#1e7f7a 70%,#2fa8a0);color:#fff;border-radius:22px;
+  padding:clamp(1.4rem,3vw,2.4rem);box-shadow:var(--shadow);
+}
+.featured h2{color:#fff}
+.featured p{color:rgba(255,255,255,.9)}
+.featured img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%;border:1px solid rgba(255,255,255,.28)}
+.featured-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.4rem;background:rgba(255,255,255,.16);color:#fff;
+  border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:.55rem 1.05rem;font-size:.9rem;font-weight:700;cursor:pointer;
+  transition:background .18s,transform .18s;
+}
+.mini-btn:hover{background:rgba(255,255,255,.3);transform:translateY(-2px)}
+.mini-btn.active{background:#fff;color:var(--brand-dark)}
+.mini-btn .count{font-variant-numeric:tabular-nums}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-item h3{margin:0;font-size:1rem}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .icon{flex:0 0 auto;color:var(--brand);font-weight:800;transition:transform .2s}
+.faq-q[aria-expanded="true"] .icon{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--muted);font-size:.94rem}
+.faq-a.open{max-height:340px;padding:0 1.1rem 1.1rem}
+
+/* footer */
+.site-footer{background:#0e3d41;color:rgba(255,255,255,.84);padding:clamp(2.2rem,4vw,3.2rem) 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;letter-spacing:.04em;margin-bottom:.8rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.site-footer a{color:rgba(255,255,255,.82)}
+.site-footer a:hover,.site-footer a:focus{color:var(--accent)}
+.footer-about p{font-size:.9rem;color:rgba(255,255,255,.74)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.18);margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;color:rgba(255,255,255,.62)}
+
+/* to top + toast */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,.24);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.4rem);z-index:80;
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 12px 28px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:90;display:none;place-items:center;padding:1rem;background:rgba(12,32,36,.62)}
+.modal.open{display:grid}
+.modal-card{background:var(--card);border-radius:18px;max-width:35rem;width:100%;padding:1.5rem 1.5rem 1.3rem;box-shadow:0 24px 60px rgba(0,0,0,.34);max-height:86vh;overflow:auto}
+.modal-card h3{margin-bottom:.6rem}
+.modal-card p{color:var(--muted);font-size:.94rem}
+.modal-close{
+  border:0;background:var(--brand-light);color:var(--brand-dark);border-radius:999px;padding:.5rem 1.1rem;font-weight:700;cursor:pointer;
+}
+.modal-close:hover{background:var(--brand);color:#fff}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .featured{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 1rem .9rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{padding:.6rem .7rem}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:.4rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;flex:1}
+  .toolbar{flex-direction:column;align-items:stretch}
+}
+@media (max-width:480px){
+  .logo{font-size:.98rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="海角披风少年爱老妈 首页">
+      <span class="logo-mark" aria-hidden="true">海角</span>
+      海角披风少年爱老妈
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story" aria-current="true">品牌故事</a></li>
+        <li><a href="#collection" aria-current="false">披风系列</a></li>
+        <li><a href="#daily" aria-current="false">温情日常</a></li>
+        <li><a href="#journal" aria-current="false">海角手记</a></li>
+        <li><a href="#faq" aria-current="false">常见问答</a></li>
+        <li><a href="#contact" aria-current="false">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-kicker">海边生活 · 亲子成长 · 温情影像</span>
+        <h1 id="heroTitle">海角披风少年爱老妈</h1>
+        <p>海风把衣角吹起来的时候，少年总会回头看一眼身后的老妈。我们把“海角披风少年爱老妈”做成一个有温度的内容与文创品牌：记录海边披风少年的成长故事，也把披风少年与老妈的温情日常，变成随手可以带走的礼物。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collection">浏览披风系列</a>
+          <a class="btn btn-ghost" href="#story">先看品牌故事</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=70" alt="海角披风少年爱老妈：少年披着浅色披风站在海边礁石上远望海面" width="900" height="675">
+        <figcaption>海角披风少年爱老妈 · 海边影像记录，少年与老妈一起走过的第三年</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="品牌数据">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>12 季</b><span>海边披风影像记录</span></div>
+      <div class="stat"><b>46 件</b><span>披风文创原创设计</span></div>
+      <div class="stat"><b>3.8 万+</b><span>亲子家庭读者关注</span></div>
+      <div class="stat"><b>9 城</b><span>海角活动足迹</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">品牌故事</span>
+        <h2 id="storyTitle">一件披风，把少年和老妈连在一起</h2>
+        <p>“海角披风少年爱老妈”并不是一句口号，而是从一次海边散步开始的日常。风吹起洗得发白的旧披风，少年把披风往老妈肩上一裹，说这样就不冷了。我们把这个瞬间保留下来，慢慢长成一个关于海边披风少年成长故事的内容品牌。</p>
+      </div>
+
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="海角披风少年爱老妈：清晨海边的光线下，母子二人并肩看海" width="900" height="720" loading="lazy">
+          <figcaption>清晨六点的海角，海面还没完全亮起来，披风少年和老妈已经站在堤岸上</figcaption>
+        </figure>
+        <div>
+          <p class="eyebrow">OUR BEGINNING</p>
+          <h3>从一次“回头”开始记录</h3>
+          <p>品牌的第一段素材来自一段 47 秒的手机视频：少年跑在前面，披风被海风吹得像一面小旗，跑出十几步他就回头，喊了一声“妈，快点”。就是这一声回头，让我们决定把这件事一直做下去。</p>
+          <p>后来的每一年，我们沿着海岸线走了不同的地方。白天拍海浪、礁石、被晒得发白的渔村小路，傍晚陪老妈在堤坝上坐着，听她说年轻时候怎么一个人把孩子带大。这些内容构成了品牌最核心的部分：真实的、不修饰的海边亲子日常。</p>
+          <p>我们相信，所谓“爱老妈”，不必大声。它可以是披风的一角、是回头的一句提醒、是把最凉的那杯水先递给她的动作。海角披风少年爱老妈想做的，就是把这些细小的动作认真保存下来，再交到更多家庭手里。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="collection" aria-labelledby="collectionTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">披风系列</span>
+        <h2 id="collectionTitle">海角披风文创：把海风折进行李箱</h2>
+        <p>披风是海边最常见的“轻装备”，也是我们所有设计的起点。下面的系列均以海角披风少年爱老妈为主题线索，从面料、配色到收边，都围绕海边场景反复打样。可以直接筛选关键词，找到你关心的那一类。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="披风系列标签筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="亲子" aria-pressed="false">亲子款</button>
+          <button class="chip" data-filter="防风" aria-pressed="false">防风面料</button>
+          <button class="chip" data-filter="文创" aria-pressed="false">文创周边</button>
+        </div>
+        <form class="search-box" id="searchForm" role="search">
+          <label for="searchInput" class="skip">搜索披风系列</label>
+          <input id="searchInput" type="search" placeholder="输入关键词，如 防风 / 亲子 / 海角" autocomplete="off">
+          <button type="submit">筛选</button>
+        </form>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite">共 6 件作品，当前显示全部。</p>
+
+      <div class="grid grid-3" id="collectionGrid">
+        <article class="card" data-tags="亲子 防风">
+          <div class="card-media">
+            <span class="badge">亲子款</span>
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=70" alt="海角披风少年爱老妈亲子披风：少年与老妈同款浅海蓝披风" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>潮汐蓝亲子披风</h3>
+            <p>少年规格与老妈规格成对设计，肩线位置错开，一起走海边时披风下摆会自然连成一片。防泼水面料，五级风下仍能稳稳披住。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="防风 亲子">
+          <div class="card-media">
+            <span class="badge">防风面料</span>
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=70" alt="海角披风少年爱老妈防风披风：面料近景，展示细密织纹" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>礁石灰防风披风</h3>
+            <p>面料经过三层复合处理，海风直吹也不贴身。适合秋冬清晨的海角散步，收起来只有一卷毛巾大小，塞进背包不占地方。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="文创">
+          <div class="card-media">
+            <span class="badge">文创周边</span>
+            <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=800&q=70" alt="海角披风少年爱老妈文创周边：印有披风少年图案的海角笔记本" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>披风少年海角手账</h3>
+            <p>内页用海边影像做分隔页，适合记录陪老妈出门的日常。封面上那件被风吹起的披风，是品牌第一季的主视觉。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="亲子 文创">
+          <div class="card-media">
+            <span class="badge">亲子推荐</span>
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=70" alt="海角披风少年爱老妈亲子对戒：一对银质小披风造型饰品" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>小披风全银对饰</h3>
+            <p>把披风下摆的弧度缩成约 1 厘米的银饰，少年与老妈各一枚。刻字位置留在背面，可以写上那句最常见的“慢点走”。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="防风">
+          <div class="card-media">
+            <span class="badge">防风面料</span>
+            <img src="https://images.unsplash.com/photo-1520006403909-838d6b92c22e?auto=format&fit=crop&w=800&q=70" alt="海角披风少年爱老妈旅行披风：卷成一束放入旅行背包" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>折叠旅行披风</h3>
+            <p>专为出行设计的轻量版本，整件约 240 克，收纳袋自带挂扣，可以直接挂在箱侧。四个配色取自海角不同时段的天空。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="文创 亲子">
+          <div class="card-media">
+            <span class="badge">文创周边</span>
+            <img src="https://images.unsplash.com/photo-1531988042231-d39a9cc12a9a?auto=format&fit=crop&w=800&q=70" alt="海角披风少年爱老妈海角明信片套装，一张张摊放在木桌上" width="800" height="500" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>海角影像明信片</h3>
+            <p>12 张一套，全部来自真实拍摄现场。每张背面印有拍摄日期与一句当时老妈说的话，适合寄给家里，也可以留给未来的自己。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="daily" aria-labelledby="dailyTitle">
+    <div class="wrap">
+      <div class="featured">
+        <div>
+          <span class="tag" style="background:rgba(255,255,255,.18);color:#fff">温情日常</span>
+          <h2 id="dailyTitle">披风少年与老妈的温情日常是怎么拍下来的</h2>
+          <p>我们不摆拍。每一组海边影像都从聊家常开始：先帮老妈把围巾系好，再问她今天想不想走到更远的堤坝。少年的镜头通常是手机加一台旧相机，画面有点抖，但情绪很准。</p>
+          <p>拍完当天晚上，少年会挑出三张照片发给老妈，让她决定哪一张留下。这个习惯从第一季延续到第十二季，也成了海角披风少年爱老妈最有辨识度的更新方式。喜欢这种记录方式的人，可以给这个板块点个赞。</p>
+          <div class="featured-actions">
+            <button class="mini-btn" id="likeBtn" aria-pressed="false">♥ 点赞 <span class="count" id="likeCount">1286</span></button>
+            <button class="mini-btn" id="saveBtn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn" id="copyBtn">复制链接</button>
+            <button class="mini-btn" id="shareBtn">分享提示</button>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?auto=format&fit=crop&w=900&q=70" alt="海角披风少年爱老妈：瀑布与山道之间的海边小径，少年为老妈拍照" width="900" height="675" loading="lazy">
+      </div>
+
+      <ol class="timeline" style="margin-top:2.4rem" aria-label="海角披风少年爱老妈的时间线">
+        <li>
+          <span class="when">第一季 · 海岸线初访</span>
+          <h3>把旧披风洗干净</h3>
+          <p>老妈把压在衣柜最下面的旧披风拿出来晒了一整天。那天海风很大，少年第一次意识到，一件披风可以让一个人显小，也可以让一个人显得被照顾。</p>
+        </li>
+        <li>
+          <span class="when">第四季 · 冬季清晨</span>
+          <h3>堤坝上的三十分钟</h3>
+          <p>两个人坐在堤坝上没怎么说话，只听见海浪退下去的声音。后来老妈说，那是她那一年最安静的三十分钟。这期内容成为品牌流传最广的一组影像。</p>
+        </li>
+        <li>
+          <span class="when">第八季 · 渔村小馆</span>
+          <h3>一碗面里的故事</h3>
+          <p>在渔村小馆等面的间隙，老妈讲起年轻时独自带孩子的那些年。海角披风少年爱老妈第一次把文字篇幅超过影像，因为这段讲述值得被完整记录下来。</p>
+        </li>
+        <li>
+          <span class="when">第十二季 · 返回海角</span>
+          <h3>披风交给新的人</h3>
+          <p>少年把陪伴自己十二季的披风仔细叠好，送给了海角活动上认识的一对母子。故事没有结束，只是换了一双手继续被风吹起来。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section alt" id="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">海角手记</span>
+        <h2 id="journalTitle">关于海边披风少年成长故事的几点观察</h2>
+        <p>我们把读者最常问的问题整理成手记，聊聊为什么一件披风能承载亲情，也聊聊在海边记录亲子日常时，需要留意的细节。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <h3>披风为什么比外套更适合海边</h3>
+            <p>海风方向变化快，外套受限于袖子，动作一大就容易灌风。披风的开口结构让风可以从侧面穿过去，反而更稳定。对少年来说，披风还带来一点“随时能护住别人”的仪式感，这种心理感受在镜头里很明显。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>亲子影像里，先拍关系再拍构图</h3>
+            <p>很多人拍亲子照时先想站姿和机位，我们更建议先让两个人真的说几句话。老妈笑起来的瞬间往往出现在她纠正少年“领子翻一翻”的时候。海角披风少年爱老妈的大量素材都来自这种未被安排的间隙。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>把“爱老妈”落在具体的动作上</h3>
+            <p>抽象的抒情容易空。我们发现最能打动人的内容，往往是一个小动作：把披风扣好、替她挡一次风、走路时把外侧位置让出来。把这些写清楚，比反复强调感情更有力量。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>海边记录的装备越轻越好</h3>
+            <p>风大、湿度高、路面不稳，设备越少越好操作。一台手机加一条擦镜布，再带一件能当坐垫用的披风，往往比成套器材更实用。我们的影像团队也在推行这种“轻装记录”的方式。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问答</span>
+        <h2 id="faqTitle">关于海角披风少年爱老妈的问答</h2>
+        <p>点击问题展开答案，也可以直接联系我们补充你关心的话题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <h3><button class="faq-q" aria-expanded="false">海角披风少年爱老妈是一个怎样的品牌？<span class="icon" aria-hidden="true">+</span></button></h3>
+          <div class="faq-a"><p>它同时是一个海边亲子内容品牌和一个轻量文创品牌。内容部分持续更新海边披风少年成长故事，文创部分则把披风、手账、明信片等随身物件做成可以带走的记忆。两部分的共同线索，都是披风少年与老妈的温情日常。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" aria-expanded="false">披风类产品的面料需要特别护理吗？<span class="icon" aria-hidden="true">+</span></button></h3>
+          <div class="faq-a"><p>海边空气含盐分较高，建议每次使用后用清水轻拭并阴干，避免长时间暴晒。防风系列的复合面料不建议拧干，平铺晾晒即可恢复挺括。亲子款与旅行款可以按衣物标签正常水洗。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" aria-expanded="false">可以到海角活动现场体验吗？<span class="icon" aria-hidden="true">+</span></button></h3>
+          <div class="faq-a"><p>我们会按季节在海边小城组织轻量活动，内容包括亲子晨间散步、披风试穿和影像分享。活动规模控制在二十组家庭以内，报名信息会提前公布在页面的联系板块。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-q" aria-expanded="false">如何参与内容共创或投稿？<span class="icon" aria-hidden="true">+</span></button></h3>
+          <div class="faq-a"><p>欢迎提交你在海边拍下的亲子画面或一段小故事。投稿入口位于页面下方，也可以通过联系板块发送简介。我们会挑选有真实细节的内容进入海角手记栏目，并在刊登时标注作者信息。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">联系我们</span>
+        <h2 id="contactTitle">一起把海角的故事拍下去</h2>
+        <p>无论你是想了解披风系列、预约海角活动，还是想投稿一段陪老妈看海的日常，都欢迎从这里开始。我们回复不算快，但每条都会认真看。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="card-body">
+            <h3>内容投稿</h3>
+            <p>提交海边摄影、短篇手记或亲子影像记录，经筛选后将刊入海角手记。</p>
+            <p><button class="btn btn-primary" id="submitBtn" type="button">打开投稿入口</button></p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>活动预约</h3>
+            <p>亲子晨间散步、披风试穿与影像分享，每场二十组家庭以内。</p>
+            <p><button class="btn btn-primary" id="authorBtn" type="button">查看主理人信息</button></p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>合作咨询</h3>
+            <p>面料供应、线下空间联动、公益亲子项目，均可通过邮件沟通细节。</p>
+            <p><a class="btn btn-primary" href="mailto:hello@haijiao-cloak.example">发送邮件</a></p>
+          </div>
+        </div>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--muted);font-size:.9rem">联系邮箱：hello@haijiao-cloak.example · 工作时间：周一至周五 09:30–18:00 · 更新于 2026 年 12 月</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h3>海角披风少年爱老妈</h3>
+        <p>记录海边披风少年的成长故事，也把披风少年与老妈的温情日常做成可以带走的物件。海风会变，回头的那一眼不会变。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#collection">披风系列</a></li>
+          <li><a href="#daily">温情日常</a></li>
+          <li><a href="#journal">海角手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">投稿与合作</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>温馨提示</h3>
+        <ul>
+          <li>海边风大，披风请系好肩扣</li>
+          <li>盐分较高，使用后请清水轻拭</li>
+          <li>记录亲子影像时注意礁石湿滑</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 海角披风少年爱老妈 · 保留所有权利</span>
+      <span>海边披风少年成长故事 · 披风少年与老妈的温情日常</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+    <p style="margin-bottom:0"><button class="modal-close" id="modalClose" type="button">知道了</button></p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "海角披风少年爱老妈",
+  "alternateName": "海角披风少年",
+  "description": "海边披风少年爱老妈品牌官网，记录海边披风少年的成长故事与披风少年和老妈的温情日常，提供亲子披风及相关文创产品。",
+  "url": "https://haijiao-cloak.example/",
+  "slogan": "海风吹起披风，回头看一眼老妈",
+  "areaServed": "中国",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "email": "hello@haijiao-cloak.example",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "海角披风少年爱老妈",
+  "url": "https://haijiao-cloak.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://haijiao-cloak.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "海角披风少年爱老妈是一个怎样的品牌？",
+      "acceptedAnswer": {"@type": "Answer", "text": "它同时是一个海边亲子内容品牌和一个轻量文创品牌，持续更新海边披风少年成长故事，并把披风、手账、明信片等随身物件做成可以带走的记忆。"}
+    },
+    {
+      "@type": "Question",
+      "name": "披风类产品的面料需要特别护理吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "海边空气盐分较高，建议使用后清水轻拭并阴干，避免长时间暴晒；复合面料不建议拧干，平铺晾晒即可。"}
+    },
+    {
+      "@type": "Question",
+      "name": "可以到海角活动现场体验吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "可以。活动包括亲子晨间散步、披风试穿和影像分享，规模控制在二十组家庭以内，报名信息会提前公布。"}
+    },
+    {
+      "@type": "Question",
+      "name": "如何参与内容共创或投稿？",
+      "acceptedAnswer": {"@type": "Answer", "text": "欢迎提交海边亲子画面或小故事，可通过投稿入口或联系板块发送简介，入选内容将刊入海角手记栏目。"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', String(open));
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(sec){ if(sec.offsetTop <= pos) current = sec; });
+    navLinks.forEach(function(a){
+      a.setAttribute('aria-current', a.getAttribute('href') === '#' + current.id ? 'true' : 'false');
+    });
+  }, {passive:true});
+
+  /* 搜索 + 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var grid = document.getElementById('collectionGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var hint = document.getElementById('filterHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase() + ' ' + tags.toLowerCase();
+      var matchFilter = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var matchQuery = q === '' || text.indexOf(q) !== -1;
+      var show = matchFilter && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var empty = grid.querySelector('.no-result');
+    if(visible === 0){
+      if(!empty){
+        empty = document.createElement('p');
+        empty.className = 'no-result';
+        empty.textContent = '没有找到匹配该关键词的披风系列，试试“亲子”“防风”或“文创”。';
+        grid.appendChild(empty);
+      }
+      hint.textContent = '未找到匹配结果，可更换关键词或切换标签。';
+    } else {
+      if(empty) empty.remove();
+      var label = activeFilter === 'all' ? '全部' : activeFilter;
+      hint.textContent = '共 ' + cards.length + ' 件作品，当前显示 ' + visible + ' 件（标签：' + label + (q ? '，关键词：' + searchInput.value.trim() : '') + '）。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchForm.addEventListener('submit', function(e){ e.preventDefault(); applyFilter(); });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = 1286;
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.getAttribute('aria-pressed') !== 'true';
+    likeBtn.setAttribute('aria-pressed', String(on));
+    likeBtn.classList.toggle('active', on);
+    likeCount.textContent = on ? baseLikes + 1 : baseLikes;
+    showToast(on ? '已点赞，谢谢喜欢海角披风少年爱老妈' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var on = saveBtn.getAttribute('aria-pressed') !== 'true';
+    saveBtn.setAttribute('aria-pressed', String(on));
+    saveBtn.classList.toggle('active', on);
+    saveBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+    showToast(on ? '已收藏“海角披风少年爱老妈”专题' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可分享给家人'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(done);
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(err){}
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享提示：把海角的那一眼发给重要的人');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      var panel = btn.parentElement.nextElementSibling;
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var lastFocus = null;
+  function openModal(title, body){
+    lastFocus = document.activeElement;
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modal.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    if(lastFocus) lastFocus.focus();
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口', '请将海边亲子影像或手记发送至 hello@haijiao-cloak.example，标题注明“海角投稿”。我们会在七个工作日内回复初审结果，入选内容可署名。');
+  });
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('主理人信息', '品牌主理人是一位在海边长大的拍摄者，十二季影像均由他本人记录完成。他习惯在拍完之后先问老妈想留下哪一张，这个习惯也成为整个内容板块的更新规则。');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
